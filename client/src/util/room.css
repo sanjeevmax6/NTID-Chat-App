@@ -1,0 +1,94 @@
+.welcome {
+  margin-top: 7%;
+}
+
+.room-id-options {
+  padding: 1em;
+  width: 30%;
+  margin: auto;
+}
+
+@media (max-width: 600px) {
+  .room-id-options {
+    padding: 1em;
+    width: 100%;
+    margin: auto;
+  }
+}
+
+.inner {
+  display: inline-block;
+  height: 150px;
+  margin: 10px;
+  width: 20%;
+  background: #a065ff;
+}
+
+/* .mute-button {
+  margin-left: 13.5px;
+  margin-right: 13.5px;
+}
+
+.unmute-button {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.video-off-button {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.video-on-button {
+  margin-left: 7px;
+  margin-right: 7px;
+} */
+
+.icon-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.icon-wrapper {
+  width: 48px;   /* fixed width to accommodate the largest icon */
+  height: 48px;  /* for vertical centering */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mute-button,
+.unmute-button,
+.video-on-button,
+.video-off-button,
+.room-config {
+  margin: 0;
+}
+
+.chat-box-wrapper {
+  min-width: '50%';
+  max-width: '50%';
+  flex: 1;
+  margin-right: 4px;
+}
+
+/* Font styling for isTyping box to stick to bottom */
+.scrolling-caption-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.caption-container {
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+.typing-indicator-wrapper {
+  border-top: 1px solid #ddd;
+  background-color: white;
+  z-index: 10;
+}
